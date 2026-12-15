@@ -132,7 +132,7 @@
     add('700 {px} ' + script, 32, W.heading, 1.3, 0, { upper: true, track: 0.14 });
     W.stanzas.forEach(function (lines, i) {
       var last = i === W.stanzas.length - 1, size = last ? 64 : 50;     // step-2, and step-3 for the last stanza
-      lines.forEach(function (l, j) { add('700 {px} ' + hand, size, l, last ? 1.22 : 1.28, j ? 0 : i ? size * 1.1 : 80, { hang: 0.8 }); });
+      lines.forEach(function (l, j) { add('700 {px} ' + hand, size, l, last ? 1.22 : 1.28, j ? 0 : i ? size * 1.1 : 80); });
     });
     add('700 {px} ' + hand, 50, W.signoff, 1.28, 55);
     add('italic 400 {px} ' + script, 32, W.stamp, 1.4, 48);

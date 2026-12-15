@@ -139,8 +139,8 @@
 /* one long sheet of the same card stock, in his hand */
 .overlay .letter-sheet{width:var(--letter-w);padding:var(--letter-pad);border-radius:var(--r-card);background:var(--letter-paper);box-shadow:var(--sh-card);
   color:var(--c-ink);font:700 var(--step-2)/var(--lh-snug) var(--font-hand);font-variation-settings:var(--hand-axes);text-align:start;overflow-wrap:anywhere}
-/* one of his lines that wraps hangs, so his own line breaks stay readable (the PNG does the same) */
-.overlay .letter-stanza p{text-wrap:pretty;padding-inline-start:.8em;text-indent:-.8em}
+/* flush left alignment so wrapped lines stay neat and straight (the PNG does the same) */
+.overlay .letter-stanza p{text-wrap:pretty}
 .overlay .letter-stanza + .letter-stanza{margin-top:var(--letter-gap)}
 .overlay .letter-stanza--last{font-size:var(--step-3)}
 .overlay .letter-signoff{margin-top:var(--letter-gap)}
