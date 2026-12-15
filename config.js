@@ -19,12 +19,12 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
+  name: "Fajrina Nurhaliza", // her name, the way you'd write it in a sentence
   nickname: "Baby",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/person.jpg",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "",              // your name. "" = your name is never shown anywhere
@@ -53,6 +53,10 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
+     { src: "assets/images/photo3.jpg", caption: "" },
+      { src: "assets/images/photo4.jpg", caption: "" },
+       { src: "assets/images/photo5.jpg", caption: "" },
+        { src: "assets/images/photo6.jpg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 

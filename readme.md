@@ -87,7 +87,7 @@ Put your photos in assets/images, then list them in config.js, part 5:
 1 to 12 photos, any size and any shape. They are shown whole, never cropped.
 caption is optional ("" = no caption).
 Tip: keep each photo under ~2000 px and ~1 MB so it opens fast on her phone.
-Her picture for the "Starring" slide is portrait: "assets/images/person.png" (part 1).
+Her picture for the "Starring" slide is portrait: "assets/images/person.jpg" (part 1).
 Heads-up: photo3.jpg to photo5.jpg are copies of photo1.jpg and photo2.jpg. Replace or delete them.
 ```
 
